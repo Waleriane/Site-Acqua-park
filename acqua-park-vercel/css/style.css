@@ -2077,3 +2077,6 @@ body.ride-slide .whats-fab { opacity: 0; pointer-events: none; transform: scale(
   -webkit-mask-image: none; mask-image: none;
 }
 @media (max-width: 760px) { .section-head::before { width: 120px; margin-left: -60px; top: -34px; } }
+
+/* 37. benefícios: 3 cards (o último ocupa a linha inteira) */
+.perks > .perk:last-child:nth-child(odd) { grid-column: 1 / -1; }
