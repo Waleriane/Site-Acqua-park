@@ -2080,3 +2080,7 @@ body.ride-slide .whats-fab { opacity: 0; pointer-events: none; transform: scale(
 
 /* 37. benefícios: 3 cards (o último ocupa a linha inteira) */
 .perks > .perk:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* 38. botões do final da descida alinhados na mesma linha */
+.ride__final-actions { align-items: center; }
+.ride__final-actions > .hs__btn, .ride__final-actions > .ride__btn2 { margin-top: 0; min-height: clamp(52px, 3.8vw, 68px); }
